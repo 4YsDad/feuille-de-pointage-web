@@ -6,7 +6,7 @@
     "background_color": "#121212",
     "theme_color": "#A359C0",
     "description": "Compteur de points pour vos parties de cartes, jeux et sports.",
-    "orientation": "portrait-primary",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {
